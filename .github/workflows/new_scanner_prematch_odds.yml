@@ -2,8 +2,6 @@ name: New Scanner prematch 1X2 snapshots
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '*/5 8-22 * * *'
 
 permissions:
   contents: read
