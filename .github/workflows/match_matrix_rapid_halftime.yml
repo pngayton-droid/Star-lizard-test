@@ -2,8 +2,6 @@ name: Match Matrix rapid halftime polling
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '2,17,32,47 8-22 * * *'
 
 permissions:
   contents: read
