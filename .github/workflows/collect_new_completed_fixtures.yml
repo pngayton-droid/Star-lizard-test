@@ -1,8 +1,6 @@
 name: Collect new completed fixtures (10 leagues)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '15 6 * * *'
 permissions:
   contents: read
 concurrency:
